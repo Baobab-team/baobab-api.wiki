@@ -12,6 +12,7 @@ Le but de ce document est d'expliquer comment gérer la base de données.
 
 **La commande #2 & #3 devrait être rouler régulièrement pour avoir les derniers changements**
 
+**Pour rouler dans docker rajouter `docker-compose exec backend python` devant**
 Lien utile: 
 * [Flask-migrate](https://flask-migrate.readthedocs.io/en/latest/)
 * [Flask SQLALchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)
