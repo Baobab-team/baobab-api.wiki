@@ -11,7 +11,7 @@ Le but de ce document est d'expliquer comment gérer la base de données.
 `python manage.py db downgrade`
 
 **La commande #2 & #3 devrait être rouler régulièrement pour avoir les derniers changements**
-**Pour rouler dans docker rajouter `docker-compose exec backend python` devant**
+**Pour rouler dans docker rajouter `docker-compose exec backen` devant**
 
 Lien utile: 
 * [Flask-migrate](https://flask-migrate.readthedocs.io/en/latest/)
